@@ -1,7 +1,15 @@
-**I'm Amirali Yavari, a full-stack developer. I've been programming for two years, constantly exploring new approaches to coding, interface design, and security, and putting what I learn into practice. Professionally, I work with PHP and Express.js on the backend, and React.js and Next.js on the frontend, along with JavaScript, TypeScript, Node.js, MySQL, and Lua, mainly for game scripting.**
+I'm **Amirali Yavari**, a Full-Stack Developer with a strong focus on software engineering, system architecture, and security.
 
-**Security is very important to me, and I always try to perform security tests multiple times to identify and fix vulnerabilities.**
+I've spent the past two years developing software, analyzing systems, and exploring different approaches to building efficient, reliable, and maintainable solutions. My primary programming languages are **C++ and C#**, with a strong interest in low-level programming, performance optimization, and system-level development.
 
-**Recently, I've also started learning C++, Flutter, and Dart, expanding my skills toward software development. Maybe in the near future, you'll see me as a software developer too. :)**
+Beyond my core languages, I work with **C, Lua, Python, Java, Rust, JavaScript, and TypeScript**, applying them across different areas of software development.
 
-**My favourite games are Counter-Strike 2 and Rainbow Six Siege. And if I ever run out of coffee, Monster Energy can be a pretty interesting replacement. Anyway...**
+I approach development with precision. Code should be predictable, systems should be reliable, and security should never be an afterthought. I prioritize thorough testing, vulnerability analysis, and identifying weaknesses before they become problems.
+
+I'm continuously expanding my technical knowledge, exploring new technologies, and challenging my understanding of how software works beneath the surface.
+
+**No unnecessary complexity. No compromises on security. Just engineering.**
+
+Outside development, I'm interested in competitive gaming, particularly **Counter-Strike 2** and **Rainbow Six Siege**.
+
+Coffee is usually enough. Everything else is optional.
