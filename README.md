@@ -1,103 +1,84 @@
-```html
+
 <div align="center">
 
-  <h1>❄️ Amirali Yavari ❄️</h1>
-  <h3>Full-Stack Developer | C++ & C#</h3>
+# ❄️ Amirali Yavari ❄️
 
-  <p>
-    <strong>☃️ MERRY CHRISTMAS & HAPPY NEW YEAR ☃️</strong>
-  </p>
+### Full-Stack Developer | C++ & C#
 
-  <img src="./assets/banner.png" width="100%" alt="Amirali Yavari Banner"/>
+**🎄 CHRISTMAS EDITION 2026 🎄**
 
-  <br/>
+<img src="assets/christmas-banner.gif" width="100%" alt="Christmas Banner"/>
 
-  <p>
-    <img src="https://img.shields.io/badge/C++-Primary-8B0000?style=flat-square&logo=cplusplus&logoColor=white"/>
-    <img src="https://img.shields.io/badge/C%23-Primary-14532D?style=flat-square&logo=csharp&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Security-Focused-B8860B?style=flat-square&logo=shieldsdotio&logoColor=white"/>
-  </p>
+`C++` · `C#` · `Systems Programming` · `Security`
 
 </div>
 
 ---
 
-<h2 align="center">🎄 About Me</h2>
+## 🎄 About Me
 
 I'm **Amirali Yavari**, a Full-Stack Developer with a strong focus on software engineering, system architecture, and security.
 
-I've spent the past two years developing software, analyzing systems, and exploring different approaches to building efficient, reliable, and maintainable solutions. My primary programming languages are **C++ and C#**, with a strong interest in low-level programming, performance optimization, and system-level development.
+I've spent the past two years developing software, analyzing systems, and exploring different approaches to building efficient, reliable, and maintainable solutions.
+
+My primary programming languages are **C++ and C#**, with a strong interest in low-level programming, performance optimization, and system-level development.
 
 Beyond my core languages, I work with **C, Lua, Python, Java, Rust, JavaScript, and TypeScript**, applying them across different areas of software development.
 
-I approach development with precision. Code should be predictable, systems should be reliable, and security should never be an afterthought. I prioritize thorough testing, vulnerability analysis, and identifying weaknesses before they become problems.
+I approach development with precision. Code should be predictable, systems should be reliable, and security should never be an afterthought.
 
 I'm continuously expanding my technical knowledge, exploring new technologies, and challenging my understanding of how software works beneath the surface.
 
+---
+
+## ⚙ Engineering Philosophy
+
 <div align="center">
 
-  <h3>❄️ No unnecessary complexity. ❄️</h3>
-  <h3>🎄 No compromises on security. 🎄</h3>
-  <h3>Just engineering.</h3>
+### No unnecessary complexity.
+### No compromises on security.
+### Just engineering.
 
 </div>
 
 ---
 
-<h2 align="center">🎅 Technical Stack</h2>
+## 🎅 Technical Stack
 
-<div align="center">
+**Primary Languages**
 
-  <h3>Primary Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs" />
+</p>
 
-  <img src="https://skillicons.dev/icons?i=cpp,cs"/>
+**Additional Languages**
 
-  <h3>Additional Languages</h3>
-
-  <img src="https://skillicons.dev/icons?i=c,lua,python,java,rust,js,ts"/>
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,lua,python,java,rust,js,ts" />
+</p>
 
 ---
 
-<h2 align="center">🎁 Beyond Coding</h2>
+## 🎮 Beyond Coding
 
-<div align="center">
-
-  🎮 Counter-Strike 2
-
-  🎮 Rainbow Six Siege
-
-  ☕ Coffee enthusiast
-
-  🎄 Christmas atmosphere enthusiast
-
-</div>
+- Counter-Strike 2
+- Rainbow Six Siege
+- Coffee enthusiast
 
 ---
 
 <div align="center">
 
-  <h3>❄️ Season's Greetings ❄️</h3>
+### ❄️ SEASON'S GREETINGS ❄️
 
-  <p>
-    <strong>Precision over complexity.</strong>
-    <br/>
-    <strong>Security over convenience.</strong>
-    <br/>
-    <strong>Engineering over everything.</strong>
-  </p>
+**Precision over complexity.**
 
-  <img src="https://img.shields.io/badge/Made%20with-Precision-14532D?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Season-Christmas-8B0000?style=flat-square"/>
+**Security over convenience.**
 
-  <br/><br/>
+**Engineering over everything.**
 
-  <sub>© Amirali Yavari · 2026</sub>
+### 🎄 Merry Christmas 2026 🎄
 
-  <br/><br/>
-
-  ❄️ 🎄 ❄️ 🎅 ❄️ 🎄 ❄️
+<sub>© Amirali Yavari · 2026</sub>
 
 </div>
-```
