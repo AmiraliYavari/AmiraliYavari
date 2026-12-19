@@ -1,11 +1,3 @@
-<div align="center">
-
-<img src="assets/banner.png" width="100%" alt="Amirali Yavari"/>
-
-</div>
-
----
-
 I'm **Amirali Yavari**, a Full-Stack Developer with a strong focus on software engineering, system architecture, and security.
 
 I've spent the past two years developing software, analyzing systems, and exploring different approaches to building efficient, reliable, and maintainable solutions. My primary programming languages are **C++ and C#**, with a strong interest in low-level programming, performance optimization, and system-level development.
@@ -44,4 +36,3 @@ Outside development, I'm interested in competitive gaming, particularly:
 </div>
 
 Coffee is usually enough. Everything else is optional.
-```
